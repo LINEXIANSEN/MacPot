@@ -1,2 +1,2 @@
 # MacPot
-视频播放软件
+Mac 原生视频播放器，功能对标 PotPlayer
